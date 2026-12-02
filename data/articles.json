@@ -1,6 +1,24 @@
 {
   "ia": [
     {
+      "id": "1b324eb9d7df08e8",
+      "title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
+      "source": "Le Monde — Intelligence artificielle",
+      "published": "2026-12-01T19:21:52+00:00",
+      "summary": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
+      "image": "https://img.lemde.fr/2026/11/26/696/0/8416/4208/644/322/60/0/c08603e_ftp-1-p328gvjquf7u-2026-11-26t193509z-943065891-rc2vvoamxzrc-rtrmadp-3-eu-summit.JPG"
+    },
+    {
+      "id": "406166dc85cec4da",
+      "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+      "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients",
+      "source": "ActuIA",
+      "published": "2026-12-01T17:40:00+00:00",
+      "summary": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations vérifiées. Google a d'abord réservé Gemini 4 Argon à des spécialistes de la cyberdéfense, et OpenAI a renoncé à GPT-6.1 Astra. Le 30 novembre, Dario Amodei a annoncé le report à jan",
+      "image": "https://www.actuia.com/storage/uploads/generated/11651-gsriqvpn-1200.jpg"
+    },
+    {
       "id": "75308bdba1242df0",
       "title": "Abou Dhabi teste OpenAI sur ses contrôles d'importations alimentaires",
       "url": "https://www.actuia.com/actualite/abou-dhabi-teste-openai-sur-ses-controles-dimportations-alimentaires",
@@ -74,6 +92,24 @@
     }
   ],
   "cybersecurite": [
+    {
+      "id": "79cbb61f8e3b1927",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050",
+      "source": "CERT-FR",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "image": ""
+    },
+    {
+      "id": "09cdc23050e6d267",
+      "title": "Cybermalveillance.gouv.fr dévoile sa 4e étude sur la maturité cyber des collectivités et publie avec l’AMF, un memento sur la cybersécurité à destination des communes rurales. Les 2 entités appellent les collectivités à engager les actions prioritaires face à cet enjeu sociétal.",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-etude-2026-cybersecurite-collectivites",
+      "source": "Cybermalveillance.gouv.fr",
+      "published": "2026-11-24T09:46:12+00:00",
+      "summary": "À l’occasion de sa participation au Salon des Maires et des Collectivités locales, Cybermalveillance.gouv.fr publie sa quatrième étude* sur la maturité des collectivités en matière de cybersécurité et lance avec l’AMF un mémento sur la cybersécurité pour les communes rurales. 2 ans…",
+      "image": "https://www.cybermalveillance.gouv.fr/medias/2026/11/2026CollTerr.jpg"
+    },
     {
       "id": "dd96f36af65d07c3",
       "title": "Hameçonnage aux faux votes pour des concours sur WhatsApp",
